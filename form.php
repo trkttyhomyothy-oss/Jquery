@@ -75,6 +75,11 @@
         *{
             font-family: 'Orbitron';
             justify-content: center;
+
+        }
+        body{
+            
+            background:#7f0080;
         }
     </style>
 </head>
@@ -146,4 +151,4 @@
 </body>
 
 </html>
-```
+
